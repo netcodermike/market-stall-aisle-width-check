@@ -1,0 +1,52 @@
+{
+  "stalls": [
+    {
+      "id": "Lower A",
+      "row": "lower",
+      "x": 0,
+      "y": 0,
+      "width": 6,
+      "depth": 2
+    },
+    {
+      "id": "Lower B",
+      "row": "lower",
+      "x": 6,
+      "y": 0,
+      "width": 6,
+      "depth": 3
+    },
+    {
+      "id": "Lower C",
+      "row": "lower",
+      "x": 8,
+      "y": 2.25,
+      "width": 3,
+      "depth": 2
+    },
+    {
+      "id": "Upper A",
+      "row": "upper",
+      "x": 0,
+      "y": 5,
+      "width": 7,
+      "depth": 1
+    },
+    {
+      "id": "Upper B",
+      "row": "upper",
+      "x": 7,
+      "y": 4,
+      "width": 5,
+      "depth": 1.5
+    },
+    {
+      "id": "Upper C",
+      "row": "upper",
+      "x": 12,
+      "y": 5,
+      "width": 2,
+      "depth": 1
+    }
+  ]
+}
